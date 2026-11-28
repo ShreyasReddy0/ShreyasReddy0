@@ -1,27 +1,59 @@
-# About Me
-🚀 I’m an IT student and developer working on [CodFix AI](http://github.com/CodFix-AI), an AI-powered platform focused on code analysis and security.
+Hey, I'm Shreyas 👋
 
-🧠 I enjoy solving Data Structures and Algorithms problems and regularly practice DSA on platforms like [LeetCode](https://leetcode.com/u/ShreyasReddy0/) to strengthen my problem-solving skills.
+I'm an IT student who spends a lot of time coding, experimenting with ideas, and figuring out how things work.
 
-🔐 I’m currently learning Python, backend development, and cybersecurity, with a strong interest in building secure and scalable systems.
+Currently working on [CodFix AI](http://github.com/CodFix-AI), an AI-powered code analysis and security platform.
 
-📈 I like working on real-world projects, exploring new technologies, and continuously improving my fundamentals.
-
-## 🌐 Socials
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreyasreddy0/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-red?logo=adobeacrobatreader&logoColor=white)](https://drive.google.com/file/d/1vJghOTJ48JG8Ri1FQA10PKriI86qpdTq/view?usp=sharing)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?logo=leetcode&logoColor=black)](https://leetcode.com/u/ShreyasReddy0/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreyasreddysoli@gmail.com)
+What I'm up to
+Building and experimenting with projects.
+Practicing DSA on LeetCode.
+Learning Python, backend development, and cybersecurity.
+Trying out new tools and improving my coding fundamentals.
+Tech I work with
 
 
-# 💻 Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+## Tech Stack
 
-# 📊 GitHub Stats
+### Languages
+![Python](https://img.shields.io/badge/Python-1E1E2E?style=flat-square&logo=python&logoColor=FFD43B)
+![Java](https://img.shields.io/badge/Java-1E1E2E?style=flat-square&logo=openjdk&logoColor=ED8B00)
+![JavaScript](https://img.shields.io/badge/JavaScript-1E1E2E?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
+### Backend & Databases
+![Node.js](https://img.shields.io/badge/Node.js-1E1E2E?style=flat-square&logo=nodedotjs&logoColor=6DA55F)
+![Django](https://img.shields.io/badge/Django-1E1E2E?style=flat-square&logo=django&logoColor=44B78B)
+![MongoDB](https://img.shields.io/badge/MongoDB-1E1E2E?style=flat-square&logo=mongodb&logoColor=47A248)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E1E2E?style=flat-square&logo=postgresql&logoColor=4169E1)
 
-![](https://nirzak-streak-stats.vercel.app/?user=ShreyasReddy0&theme=vision-friendly-dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyasReddy0&theme=vision-friendly-dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-1E1E2E?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-1E1E2E?style=flat-square&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-1E1E2E?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![Vercel](https://img.shields.io/badge/Vercel-1E1E2E?style=flat-square&logo=vercel&logoColor=FFFFFF)
+![Arduino](https://img.shields.io/badge/Arduino-1E1E2E?style=flat-square&logo=arduino&logoColor=00979D)
+
+
+
+### Find Me Elsewhere
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E1E2E?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/shreyasreddy0/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1E1E2E?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/ShreyasReddy0/)
+[![Resume](https://img.shields.io/badge/Resume-1E1E2E?style=flat-square&logo=adobeacrobatreader&logoColor=FF5252)](https://drive.google.com/file/d/1vJghOTJ48JG8Ri1FQA10PKriI86qpdTq/view?usp=sharing)
+[![Email](https://img.shields.io/badge/Email-1E1E2E?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:shreyasreddysoli@gmail.com)
+
+
+
+GitHub stats
+
+<p align="center">
+ <img src="https://github-readme-stats.vercel.app/api?username=ShreyasReddy0&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+ <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShreyasReddy0&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+ <img src="https://github-readme-streak-stats.herokuapp.com/?user=ShreyasReddy0&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+ <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Contribution snake" />
+</p>
