@@ -78,12 +78,26 @@ Tech I work with
 </p>
 
 
-### Find Me Elsewhere
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-1E1E2E?style=flat-square&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/shreyasreddy0/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1E1E2E?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/ShreyasReddy0/)
-[![Resume](https://img.shields.io/badge/Resume-1E1E2E?style=flat-square&logo=adobeacrobatreader&logoColor=FF5252)](https://drive.google.com/file/d/1vJghOTJ48JG8Ri1FQA10PKriI86qpdTq/view?usp=sharing)
-[![Email](https://img.shields.io/badge/Email-1E1E2E?style=flat-square&logo=gmail&logoColor=EA4335)](mailto:shreyasreddysoli@gmail.com)
+## Around the Web
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/shreyasreddy0/" target="_blank">
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="36" height="36"/></a>
+  &nbsp;&nbsp;
+  <a href="https://leetcode.com/u/ShreyasReddy0/" target="_blank">
+    <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" title="LeetCode" width="36" height="36"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://drive.google.com/file/d/1vJghOTJ48JG8Ri1FQA10PKriI86qpdTq/view?usp=sharing" target="_blank">
+    <img src="https://cdn.simpleicons.org/googledrive/4285F4" alt="Resume" title="Resume" width="36" height="36"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:shreyasreddysoli@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" title="Email" width="36" height="36"/>
+  </a>
+</p>
+
 
 
 
