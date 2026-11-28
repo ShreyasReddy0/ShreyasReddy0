@@ -58,7 +58,8 @@ Tech I work with
 <p align="left">
   <a href="https://www.tensorflow.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" title="TensorFlow" alt="TensorFlow" width="36" height="36"/></a>
   <a href="https://pytorch.org/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/pytorch-colored.svg" title="PyTorch" alt="PyTorch" width="36" height="36"/></a>
-  <a href="https://huggingface.co/" target="_blank"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored-dark.svg" title="Hugging Face" alt="Hugging Face" width="36" height="36"/></a>
+  <a href="https://huggingface.co/" target="_blank">
+  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" title="Hugging Face" alt="Hugging Face" width="36" height="36"/></a>
 </p>
 
 ### Development Tools
