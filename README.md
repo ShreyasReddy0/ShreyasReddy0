@@ -78,25 +78,26 @@ Tech I work with
 </p>
 
 
-
 ## Around the Web
 
 <p align="left">
   <a href="https://www.linkedin.com/in/shreyasreddy0/" target="_blank">
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="36" height="36"/></a>
+    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="36" height="36"/>
+  </a>
   &nbsp;&nbsp;
   <a href="https://leetcode.com/u/ShreyasReddy0/" target="_blank">
     <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" title="LeetCode" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://drive.google.com/file/d/1vJghOTJ48JG8Ri1FQA10PKriI86qpdTq/view?usp=sharing" target="_blank">
-    <img src="https://cdn.simpleicons.org/googledrive/4285F4" alt="Resume" title="Resume" width="36" height="36"/>
+  <a href="https://img.icons8.com/fluency/48/pdf.png" target="_blank">
+    <img src="https://img.icons8.com/fluency/48/pdf.png" alt="Resume" title="Resume" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
   <a href="mailto:shreyasreddysoli@gmail.com">
-    <img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Email" title="Email" width="36" height="36"/>
+    <img src="https://img.icons8.com/color/48/gmail-new.png" alt="Gmail" title="Gmail" width="36" height="36"/>
   </a>
 </p>
+
 
 
 
