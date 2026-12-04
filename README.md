@@ -89,7 +89,7 @@ Tech I work with
     <img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" title="LeetCode" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://img.icons8.com/fluency/48/pdf.png" target="_blank">
+  <a href="https://drive.google.com/file/d/1vJghOTJ48JG8Ri1FQA10PKriI86qpdTq/view?usp=sharing" target="_blank">
     <img src="https://img.icons8.com/fluency/48/pdf.png" alt="Resume" title="Resume" width="36" height="36"/>
   </a>
   &nbsp;&nbsp;
